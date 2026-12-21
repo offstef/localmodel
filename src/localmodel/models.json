@@ -1,0 +1,49 @@
+{
+  "_comment": "Curated recommendations. Every entry must have a commercial-use license. Verify repo and file names on first pull; the app does not guarantee a model works on every machine.",
+  "models": [
+    {
+      "id": "qwen2.5-0.5b-instruct",
+      "name": "Qwen2.5 0.5B Instruct",
+      "hf_repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "filename": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "license": "Apache-2.0",
+      "commercial_use": true,
+      "params_b": 0.5,
+      "min_ram_gb": 2,
+      "tags": ["chat", "tiny"]
+    },
+    {
+      "id": "qwen2.5-1.5b-instruct",
+      "name": "Qwen2.5 1.5B Instruct",
+      "hf_repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "license": "Apache-2.0",
+      "commercial_use": true,
+      "params_b": 1.5,
+      "min_ram_gb": 3,
+      "tags": ["chat", "small"]
+    },
+    {
+      "id": "qwen3-1.7b",
+      "name": "Qwen3 1.7B",
+      "hf_repo": "Qwen/Qwen3-1.7B-GGUF",
+      "filename": "Qwen3-1.7B-Q8_0.gguf",
+      "license": "Apache-2.0",
+      "commercial_use": true,
+      "params_b": 1.7,
+      "min_ram_gb": 4,
+      "tags": ["chat", "small"]
+    },
+    {
+      "id": "phi-3.5-mini-instruct",
+      "name": "Phi-3.5 Mini Instruct",
+      "hf_repo": "bartowski/Phi-3.5-mini-instruct-GGUF",
+      "filename": "Phi-3.5-mini-instruct-Q4_K_M.gguf",
+      "license": "MIT",
+      "commercial_use": true,
+      "params_b": 3.8,
+      "min_ram_gb": 6,
+      "tags": ["chat", "medium"]
+    }
+  ]
+}
